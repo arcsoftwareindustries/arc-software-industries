@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: /
+Allow: /
+Sitemap: https://arcsoftwareindustries.github.io/arc-software-industries/sitemap.xml
